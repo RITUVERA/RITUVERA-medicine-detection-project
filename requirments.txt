@@ -1,0 +1,9 @@
+streamlit
+pillow
+pyttsx3
+SpeechRecognition
+easyocr
+numpy
+torch
+torchvision
+pyaudio
