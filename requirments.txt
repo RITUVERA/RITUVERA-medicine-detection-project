@@ -1,9 +1,10 @@
 streamlit
-pillow
-pyttsx3
+google-generativeai
 SpeechRecognition
 easyocr
 numpy
+pillow
+opencv-python-headless
 torch
 torchvision
 pyaudio
